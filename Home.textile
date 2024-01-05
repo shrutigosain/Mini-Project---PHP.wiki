@@ -1,0 +1,8 @@
+Undergrad Mini Project (PHP). 
+Web Development using PHP at Backend. I created every using PHP. 
+* Created a webpage for buying items. 
+* Created a Cart page where one can add, edit and delete items. 
+* Created Cookies to get the history (Login and Logout cookies)and details of the user.  
+* Created location sessions to fetch the real time location of the customer. 
+* Created an interface of LOGIN where the user has to create an account to purchase items online.
+
